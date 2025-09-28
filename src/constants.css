@@ -1,0 +1,14 @@
+:root {
+    --tile-size: min(10vw, 10vh); /* Responsive tile size based on viewport */
+    --light-tile: #F0D8B6;
+    --dark-tile: #B48764;
+    --bg-color: #202020;
+    --highlight: rgba(0,0,0,.1);
+    --check: #FEEC48;
+}
+
+@media all and (max-width: 450px) {
+    :root {
+        --tile-size: min(12vw, 12vh); /* Adjust for very small screens */
+    }
+}
